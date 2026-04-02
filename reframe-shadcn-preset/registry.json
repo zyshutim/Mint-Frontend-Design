@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "reframe-demo-preset",
+  "homepage": "https://example.com/reframe-demo-preset",
+  "items": [
+    {
+      "name": "reframe-demo",
+      "type": "registry:style",
+      "title": "Reframe Demo Preset",
+      "description": "A dark-first shadcn preset that brings stock components closer to the Reframe visual system for fast demo work.",
+      "author": "Codex",
+      "meta": {
+        "intent": "demo",
+        "source": "Figma page 1493:411",
+        "mode": "read-only analysis derived"
+      }
+    }
+  ]
+}
